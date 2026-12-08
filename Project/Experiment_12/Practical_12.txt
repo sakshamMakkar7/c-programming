@@ -1,0 +1,2 @@
+Practical No.: 12
+Aim: Create a program to check a number is Armstrong or not using for loop.

@@ -1,0 +1,2 @@
+Practical No.: 21
+Aim: Experiment with auto, static, register, and extern variables.
